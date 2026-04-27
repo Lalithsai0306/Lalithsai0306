@@ -32,10 +32,13 @@ I'm a final-year Data Science student passionate about turning raw data into dec
 
 ---
 
-### 🥗 [Food Nutrition Analyzer](https://github.com/Lalithsai0306/food-nutrition-analyzer-)
-**Data-driven tool for dietary decision-making**
-- Helps users optimize high-protein diets, track caloric intake, and make informed nutritional choices
-- **Stack:** Python · Pandas · Data Visualization
+### [Food Nutrition: Analysis and Visualization](https://github.com/Lalithsai0306/food-nutrition-analyzer-)
+**End-to-end ML Classification & Recommendation for calorie prediction** 
+- Developed a Python-based framework to categorize food items into calorie groups, achieving 88% accuracy with a Logistic Regression model.
+- Built a dual-track predictive system utilizing XGBoost Regressor for calorie estimation and K-Means clustering for identifying nutritionally similar items.
+- Engineered a cosine similarity-based recommendation engine suggesting healthier alternatives by optimizing for lower calories and higher nutrient density.
+- Applied Principal Component Analysis (PCA) for visualization and performed EDA using heatmaps to identify key macronutrient trends
+- **Stack** · Python . Scikit-Learn . XGBoost . PCA
 
 ---
 
@@ -73,8 +76,8 @@ I'm a final-year Data Science student passionate about turning raw data into dec
 | Degree | Institution | Score |
 |---|---|---|
 | B.Tech CSE – Data Science (2022–2026) | Swami Vivekananda Institute of Technology | ~7.0 CGPA |
-| Senior Secondary XII (2020–2022) | Sri Medha Junior College, Shamshabad | 10.00 CGPA |
-| Secondary X (2020) | Takshasila Public School, Secunderabad | 10.00 CGPA |
+| Senior Secondary XII (2020–2022) | Sri Medha Junior College, Shamshabad | 8.75.00 CGPA |
+| Secondary X (2020) | Takshasila Public School, Secunderabad | 8.76.00 CGPA |
 
 ---
 
